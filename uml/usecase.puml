@@ -1,0 +1,36 @@
+@startuml UseCase_EasyStep
+left to right direction
+skinparam packageStyle rectangle
+actor "Клиент" as Client
+actor "Администратор" as Admin
+rectangle "Интернет-магазин обуви «EasyStep»" {
+  usecase "Поиск товаров" as UC1
+  usecase "Фильтрация по размеру,\nцвету, цене" as UC2
+  usecase "Просмотр страницы товара" as UC3
+  usecase "Добавление в корзину" as UC4
+  usecase "Управление корзиной\n(количество, удаление)" as UC5
+  usecase "Просмотр истории заказов" as UC9
+  usecase "Оформление заказа" as UC6
+  usecase "Онлайн-оплата" as UC7
+  usecase "Вход / регистрация" as UC8
+  usecase "Управление товарами\n(добавление, изменение, удаление)" as UC10
+  usecase "Управление остатками и размерами" as UC11
+  usecase "Управление заказами\n(смена статуса)" as UC12
+  usecase "Просмотр отчётов о продажах" as UC13
+}
+Client --> UC1
+Client --> UC3
+Client --> UC4
+Client --> UC5
+Client --> UC9
+Client --> UC6
+Client --> UC8
+UC2 .> UC1 : <<extend>>
+UC6 .> UC7 : <<include>>
+UC6 .> UC8 : <<include>>
+UC10 <-- Admin
+UC11 <-- Admin
+UC12 <-- Admin
+UC13 <-- Admin
+UC8 <-- Admin
+@enduml
