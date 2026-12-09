@@ -31,5 +31,5 @@
 
 Дизайн-концепция и пользовательские сценарии разработаны в Figma:
 
-* **Макет проекта (Design File):** [Открыть ShoeStore в Figma](https://www.figma.com/design/PfTVHE7tZh4Q78sPysWUI1/ShoeStore-%E2%80%93-Prototip-magazin-online--Danylo-Tsaran-?t=HnFLWdEIEu9faHdL-1)
+* **Макет проекта (Design File):** [Открыть в Figma](https://www.figma.com/design/PfTVHE7tZh4Q78sPysWUI1/ShoeStore-%E2%80%93-Prototip-magazin-online--Danylo-Tsaran-?t=HnFLWdEIEu9faHdL-1)
 * **Интерактивный прототип (сценарий *каталог → карточка товара → корзина*):** [Запустить интерактивный просмотр](https://www.figma.com/proto/BN9wYvocYKXfLAjiNm4ag3?node-id=6-119&starting-point-node-id=6-119)
